@@ -1,0 +1,29 @@
+# Registers this repository in Backstage with a durable owner.
+# Proposed by the Backstage repository compliance check. Before merging:
+#   1. spec.owner  - the Backstage Group that owns this repository, written
+#                    as group:default/<group-name>. It must exist in Backstage.
+#                    Only when one person owns the repository, use
+#                    user:default/<name> and keep lifecycle experimental.
+#   2. spec.type   - what the repository contains, one of service, website,
+#                    library, documentation, github-action, backstage-plugin,
+#                    data-workspace, url, mobile-app, mobile-feature,
+#                    mobile-library, mobile-tool, or other.
+#   3. spec.lifecycle - experimental, production or deprecated. A repository
+#                    with an individual owner must be experimental.
+#   4. metadata.name  - unique name in Backstage: lowercase letters, digits
+#                    and hyphens, at most 50 characters. Keep it unless
+#                    it clashes with another component.
+# Keep the annotations: they link the component to this repository.
+# Guide: https://backstage.volvocars.net/docs/default/component/internal-developer-platform-user-guide/adding-catalog-info-yaml-to-a-repository/
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ifex
+  annotations:
+    github.com/project-slug: volvo-cars/ifex
+    backstage.io/source-location: url:https://github.com/volvo-cars/ifex
+spec:
+  type: other
+  lifecycle: experimental
+  # REQUIRED: replace with the Backstage Group that owns this repository.
+  owner: user:default/magnusfeuer-vcc
