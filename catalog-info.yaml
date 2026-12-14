@@ -26,4 +26,4 @@ spec:
   type: other
   lifecycle: experimental
   # REQUIRED: replace with the Backstage Group that owns this repository.
-  owner: user:default/magnusfeuer-vcc
+  owner: user:Feuer,Magnus
