@@ -26,4 +26,4 @@ spec:
   type: other
   lifecycle: experimental
   # REQUIRED: replace with the Backstage Group that owns this repository.
-  owner: user:Feuer,Magnus
+  owner: group:default/ifex-oss
